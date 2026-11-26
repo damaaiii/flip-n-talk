@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#51445A"/>
+  <rect x="28" y="28" width="456" height="456" rx="92" fill="#FFF0DB" stroke="#51445A" stroke-width="12"/>
+  <!-- Left Coral Bubble / Coin -->
+  <circle cx="196" cy="248" r="108" fill="#F6B8A8" stroke="#51445A" stroke-width="14"/>
+  <!-- Right Periwinkle Bubble / Coin -->
+  <circle cx="316" cy="264" r="108" fill="#A9B9E8" stroke="#51445A" stroke-width="14"/>
+  <!-- Center Overlap / Butter Yellow Heart-Star -->
+  <path d="M256 198 C256 172, 294 166, 304 192 C314 218, 256 270, 256 270 C256 270, 198 218, 208 192 C218 166, 256 172, 256 198 Z" fill="#F3D66B" stroke="#51445A" stroke-width="12" stroke-linejoin="round"/>
+  <!-- Playful Sparkle Stars -->
+  <path d="M138 118 L148 142 L172 152 L148 162 L138 186 L128 162 L104 152 L128 142 Z" fill="#E87955" stroke="#51445A" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="384" cy="128" r="18" fill="#E9A9C9" stroke="#51445A" stroke-width="8"/>
+  <circle cx="132" cy="382" r="14" fill="#B9C99D" stroke="#51445A" stroke-width="8"/>
+  <!-- Text Mark -->
+  <text x="256" y="426" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="44" letter-spacing="4" fill="#51445A">BETWEEN US</text>
+</svg>
